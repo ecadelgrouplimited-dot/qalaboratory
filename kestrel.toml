@@ -1,0 +1,15 @@
+# Kestrel project configuration.
+# Everything here is optional; CLI flags override these, which override the
+# built-in defaults.
+
+[defaults]
+# model = "claude-opus-4-8"
+# budget = 12000
+# max_tokens = 8192
+
+[verify]
+# Pin the exact checks a change must pass before it lands.
+# steps = [
+#   "cargo fmt --all -- --check",
+#   "cargo test",
+# ]
